@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="272" viewBox="0 0 1280 272" role="img" aria-labelledby="title desc">
+  <title id="title">Populous Remake</title>
+  <desc id="desc">Golden light falls over a chain of volcanic islands and a small sailing canoe.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#14546a"/><stop offset=".54" stop-color="#68b3aa"/><stop offset=".84" stop-color="#ffc675"/><stop offset="1" stop-color="#ff9771"/>
+    </linearGradient>
+    <linearGradient id="water" x2=".06" y2="1">
+      <stop stop-color="#70d7c8"/><stop offset=".22" stop-color="#2aadb0"/><stop offset=".74" stop-color="#086077"/><stop offset="1" stop-color="#0c415a"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ffdb81"/><stop offset=".38" stop-color="#ffd07b" stop-opacity=".66"/><stop offset="1" stop-color="#ffc77a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="night">
+      <stop stop-color="#081c31"/><stop offset=".45" stop-color="#09263a"/><stop offset=".62" stop-color="#0b3044" stop-opacity=".96"/><stop offset=".91" stop-color="#10455b" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#fffce1"/><stop offset="1" stop-color="#ffe3a0"/>
+    </linearGradient>
+    <path id="palm" d="M-2 0 Q4 -21 -5 -40 Q-9 -32 -19 -27 Q-18 -36 -9 -41 Q-18 -41 -27 -36 Q-21 -47 -9 -44 L-18 -50 Q-12 -52 -4 -45 Q-2 -54 7 -55 L0 -45 Q12 -51 21 -40 Q10 -44 1 -42 Q13 -40 14 -27 L7 -34 L8 -32 L-2 -40 Q5 -30 4 0Z"/>
+    <path id="bird" d="M-11 -3 Q-4 -4 0 0 Q2 -6 11 -7 Q4 -4 1 3 L-1 3 Q-5 -1 -11 -3Z"/>
+    <path id="shoal" d="M-370 -59 Q-337 -116 -274 -109 Q-187 -87 -152 -137 Q-90 -193 -35 -141 Q-5 -103 36 -96 Q137 -87 153 -18 Q164 37 115 68 Q70 91 41 151 Q-10 187 -128 170 Q-204 192 -241 112 Q-273 66 -347 59 Q-405 0 -370 -59Z"/>
+  </defs>
+  <rect width="1280" height="159" fill="url(#sky)"/>
+  <ellipse cx="944" cy="123" rx="325" ry="218" fill="url(#glow)"/>
+  <g fill="none" stroke="#fff3bf" opacity=".5">
+    <circle cx="945" cy="115" r="86"/><circle cx="945" cy="115" r="94" stroke-dasharray="1 6" stroke-width="4"/>
+    <path d="M945 0V19 M878 48l-14 -14 M1012 48l14 -14 M1036 91l30 -8 M854 91l-30 -8"/>
+  </g>
+  <circle cx="945" cy="115" r="66" fill="url(#sun)"/>
+  <path fill="#fff1bb" opacity=".62" d="M631 54l103 -3 12 -5 26 3 12 4 51 3 -128 1Z M751 81l100 -3 15 -3 44 1 -11 3 -42 2Z M1010 61l73 -4 21 -5 8 2 25 3 49 1 -85 4Z M966 109l124 -6 29 4 -62 2Z"/>
+  <path fill="#527e80" d="M400 157V89l201 42 95 -36 52 12 44 24 36 8 24 -6 26 2 31 14 32 2 35 -10 26 -3 42 -30 29 -36 21 6 27 27 34 18 23 3 51 -16 92 41v10Z"/>
+  <path fill="#fbb575" d="M978 143l27 -9 28 -19 22 -15 18 -28 -29 36 -42 30Z M1073 72l20 6 28 27 -26 -21 -7 3Z"/>
+  <path fill="#26616e" d="M579 157l18 -9 38 -4 46 -25 33 -4 23 -13 32 11 30 19 20 4 17 12 29 6 43 2 60 2 30 -4 16 -6 39 -8 66 -31 30 -33 21 -3 55 32 37 9 17 -4 31 13v36Z"/>
+  <path fill="#194655" d="M992 157l45 -5 32 -15 16 1 24 -15 21 1 19 -10 34 -34 37 -12 23 -22 37 -10v124Z"/>
+  <rect y="157" width="1280" height="115" fill="url(#water)"/>
+  <path fill="#ffec9d" d="M869 157h146l-32 4 -74 1Z M919 164l58 -1 22 2 -58 3 -44 -2Z M875 170l87 -1 12 3 -49 2Z M914 177l66 -1 -8 3 -27 2Z M927 186l37 -3 26 3 -22 2Z M904 192l64 -2 -32 4Z M920 197l29 -1 37 2 -35 3Z M915 205h46l-15 3Z M933 214l28 -3 20 3 -38 2Z M906 224l55 -2 -24 5Z M911 237l52 -4 -12 5Z" opacity=".86"/>
+  <g fill="#c8f9de" opacity=".75">
+    <path d="M635 165l200 -1 43 2 -89 1Z M1035 163h218l-122 3Z M805 176l87 1 -47 2Z M1055 184l173 -6 -28 4 -48 1Z M729 196l139 -3 -80 6Z M851 215l34 -3 17 2Z M1009 223l68 -5 -9 4Z M736 251l136 -6 -17 4Z M956 252l34 -4 39 1Z"/>
+  </g>
+  <path fill="#a5e8ce" d="M553 207l247 -22 48 3 48 2 -23 5 -58 2 -44 8 -73 5Z M1029 192l47 -3 40 -12 164 -2v18l-145 7 -43 -2Z"/>
+  <path fill="#126071" d="M494 187l135 -55 121 18 50 27 18 -1 31 9 38 5 -86 3 -62 8 -109 3Z M1048 191l38 -7 19 -9 34 -5 43 -20 98 -3v43l-107 4 -54 -2Z"/>
+  <path fill="#104254" d="M536 192l18 -82 83 -39 34 8 21 -3 53 45 26 5 26 25 34 15 40 22 -54 -7 -45 1 -52 12 -72 7Z"/>
+  <path fill="#337d78" d="M671 79l21 -3 53 45 26 5 26 25 34 15 40 22 -33 -10 -36 -4 -34 -33 -28 -9 -6 -13 -22 -13Z M1078 187l28 -12 33 -5 33 -16 -24 21Z"/>
+  <g fill="#103b4b">
+    <use xlink:href="#palm" transform="translate(807 177) rotate(-6) scale(.56)"/>
+    <use xlink:href="#palm" transform="translate(811 178) rotate(22) scale(.4)"/>
+    <use xlink:href="#palm" transform="translate(1136 183) rotate(-16) scale(.71)"/>
+    <use xlink:href="#palm" transform="translate(1141 183) rotate(14) scale(.54)"/>
+    <use xlink:href="#bird" transform="translate(845 95) rotate(7) scale(.85)"/>
+    <use xlink:href="#bird" transform="translate(872 106) rotate(-4) scale(.57)"/>
+    <use xlink:href="#bird" transform="translate(875 88) rotate(16) scale(.47)"/>
+  </g>
+  <g transform="translate(1014 202)">
+    <path fill="#082f42" d="M-28 -4Q-4 1 27 -5L16 3H-15Z M-3 -4L-1 -44L0 -4Z"/>
+    <path fill="#ffe69d" d="M1 -42Q17 -22 21 -10L1 -7Z M-5 -30L-6 -8L-18 -9Z"/>
+    <path fill="#e59259" d="M1 -23L19 -10L12 -9L1 -17Z"/>
+    <path fill="#a8e3d8" d="M-39 5L24 4L-14 7Z M-20 9h25l-14 2Z"/>
+  </g>
+  <path fill="#0b3444" d="M500 272l68 -21 67 3 83 -15 49 2 52 -7 55 7 -66 13 -28 18Z M1020 272l76 -22 29 -16 20 -5 14 -20 42 -14 15 -15 32 -9 32 -22v123Z"/>
+  <g fill="#082636">
+    <use xlink:href="#palm" transform="translate(1219 207) rotate(-19) scale(1.98)"/>
+    <use xlink:href="#palm" transform="translate(1232 204) rotate(10) scale(1.33)"/>
+    <use xlink:href="#palm" transform="translate(1188 221) rotate(-14) scale(.86)"/>
+    <path d="M1079 272l41 -14 35 -19 27 -4 18 -22 23 -12 19 3 38 -44v112Z"/>
+  </g>
+  <path fill="#55c6bf" d="M853 262l59 -4 -21 5Z M834 225l-104 4 17 -4Z M1029 250l62 -12 -17 7Z"/>
+  <rect width="918" height="272" fill="url(#night)"/>
+  <g fill="none" stroke="#67acc1" stroke-width="1.2" opacity=".12">
+    <use xlink:href="#shoal" transform="translate(-34 112) scale(.54)"/>
+    <use xlink:href="#shoal" transform="translate(-34 112) scale(.64)"/>
+    <use xlink:href="#shoal" transform="translate(-34 112) scale(.78)"/>
+    <use xlink:href="#shoal" transform="translate(-34 112) scale(.95)"/>
+    <use xlink:href="#shoal" transform="translate(-34 112) scale(1.16)"/>
+    <use xlink:href="#shoal" transform="translate(-34 112) scale(1.43)"/>
+    <use xlink:href="#shoal" transform="translate(-34 112) scale(1.7)"/>
+  </g>
+  <g fill="#f9d38e" transform="translate(348 56)">
+    <path d="M-5 -5L0 -23L5 -5L24 0L5 5L0 17L-5 5L-24 0Z M0 -8L-4 0L0 8L4 0Z" fill-rule="evenodd"/>
+    <circle r="13" fill="none" stroke="#f9d38e"/>
+    <path d="M-95 0L-32 -1V1Z M95 0L32 -1V1Z"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="348" y="161" font-family="Georgia, 'Times New Roman', serif" font-size="97" letter-spacing="4" fill="#fff5d9">POPULOUS</text>
+    <text x="348" y="216" font-family="Georgia, 'Times New Roman', serif" font-size="37" letter-spacing="18" fill="#f9d38e">REMAKE</text>
+  </g>
+  <path fill="#efbe75" d="M74 203l8 -4 8 4 -8 4Z M92 202h102v2H92Z M622 203l-8 -4 -8 4 8 4Z M502 202h102v2H502Z"/>
+</svg>

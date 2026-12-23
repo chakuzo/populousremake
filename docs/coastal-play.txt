@@ -1,0 +1,384 @@
+POPULOUS REMAKE   /   WINDOWS x64   /   BUILD 167
+
+FIRST VISIT
+
+Install Populous: The Beginning from GOG, then apply PopRe Enhanced Edition
+1.5 (build 4752) in that same folder. Each player needs their own copy.
+Extract the whole patch ZIP into a separate folder. Double-click
+Play Populous Remake.cmd or run PopulousRemake.exe in the Game folder.
+If prompted, use Find again or Browse to pop3_x64.exe in the patched folder.
+Use the same ZIP on every PC. Keep the extracted files together.
+Open earlier saves with the build that made them. Use a free slot if
+you plan to keep playing an older match.
+
+YOUR FIRST GAME
+
+Choose Play a skirmish > Start match for a land battle on compact Ridges
+against one Easy opponent. You can change the setup before starting.
+Use the mouse or the arrow keys and Enter on the main menu. Esc goes back.
+
+TRAINING
+
+Choose Training, select an exercise and press Start training.
+First crossing teaches worship and Land Bridge. Small battle starts with
+a landing party. In Prison rescue, free your Shaman from the cage.
+
+All spells starts a match with seven Medium opponents and a working
+village for every tribe.
+Your Shaman starts with all 20 spells ready, including one use each of
+Angel of Death, Volcano, Bloodlust, Teleport and Armageddon. Esc and
+Restart training reset all eight camps and spell charges.
+
+SKIRMISHES AND LAN GAMES
+
+Choose Play a skirmish to set up an offline match. Use the
+Player column to add or remove opponents. Fill empty seats lets you
+populate the island with Easy, Medium, Hard or Brutal AI in one step.
+Use the Player column again to mix levels. Easy gives you time to
+build. Expect Hard to bring a trained escort. Brutal often recruits
+a Priest first and keeps builders home while sending raiding parties.
+On land, watch for four houses before the first schools. At sea
+expect the schools first and a protected escort on the boat. In a
+long land battle a Shaman or Priest can fly past your front line.
+Keep a few defenders near the houses. In long sea battles, Medium,
+Hard and Brutal can land crews on different beaches. Keep an eye on
+the coastline even after you stop a landing.
+Every level pays the same building, training and spell costs. Easy can
+mix Fire Warriors and Priests with its Warriors. Easy, Medium and Hard
+vary their spell plans on new maps and rematches. Restart keeps the
+original plan. Brutal still chooses spells according to the fight.
+When a convoy sails, ships left behind can still load a crew for the
+next raid. Spies check the route to the door before picking a target.
+If the only followers left are Spies and the way to the enemy camp
+is blocked, they can break cover and join a local fight. The guards
+still need to notice a disguised visitor before they challenge one.
+In a sea battle, a computer opponent can rebuild from a school on
+another island even if the workers there have yet to build a dock.
+
+A mask marks each occupied camp. Drag your mask to another camp on the
+map or to another row. Click an empty camp to move there. Drop on a
+computer to swap starting places. Hosts can also drag computer players.
+You can mix the roster and the map in one drag.
+
+Tribe picks your colour and mask. Select a computer's tribe to
+trade colours with it. A human player's tribe and camp are reserved.
+Team sets alliances. Pick None to play for yourself.
+
+Use Esc, Restart match in a solo skirmish for a fresh start with the
+same map, players, teams and tribes. This leaves your saves untouched.
+
+To watch a game between computers, choose Play a skirmish and press
+Watch AI match in the top right. The first seat starts on Brutal.
+Choose a level in each Player row. Press Watch match, then click a
+tribe's mask to jump to its Shaman, or to camp if she is dead. The
+rows in F5 also jump there while spectating. P pauses. F5 shows battle,
+training, spell and Spy statistics. Pick Live for each Shaman's
+current activity, construction, training and spell charging. Hover
+an icon for its name. Use Esc to save or restart. A saved AI match
+reopens in spectator mode. Select Play my tribe in the solo lobby
+if you want to control the first camp again.
+
+To play with friends, use the same ZIP on each PC on a trusted LAN.
+
+  1. Everyone chooses a player name. One person selects Host a LAN game,
+     checks the local address and selects Open room. 127.0.0.1 is only
+     usable on the same PC. The default game port is TCP 27846.
+  2. Friends choose Join a LAN game, Find rooms and the host's name.
+     You can also paste the host's address with its port. The host can
+     copy it from the lobby. Use direct entry if the room isn't listed.
+     Optional room search uses UDP 27847 while the lobby is open.
+  3. If the host set a room key, enter it. Use a temporary key for this
+     game. The local protocol does not encrypt messages or the key.
+  4. Pick your tribe, team and camp. The same team number means allies.
+     Set Team to None for everyone to play a free-for-all. You can mix
+     teams and independent players, leave seats closed or add computers.
+     A match needs at least two opposing sides.
+     Random rolls a new map. To replay a map, enter its six-digit seed
+     and select Apply with the same landscape, size and camp count.
+  5. Guests select Ready. Setup changes clear readiness. The host starts
+     the match. Teams stay fixed until everyone returns to the lobby.
+
+MAP CHOICE
+
+Use Landscape, Size and Camps above the lobby map. Try these starts.
+
+  Ridges           Follow ridges from each camp to the high ground.
+  Mainland         Fight overland among hills and lakes.
+  Narrow straits   One Land Bridge can connect you to the centre.
+  Open ocean       Send boats or balloons between separate islands.
+  Two coasts       Start on one of two continents divided by a rift.
+  Crater           Approach the shrines from a ring road.
+  Shared islands   Two camps share each island. Sail to the totems.
+  Highlands        Follow the valleys or bridge up to the mesa.
+
+Compact is 128 cells across, Standard 192, Vast 256, Grand 384 and Epic
+512. Pick 4, 6 or 8 starting camps and leave any you like unused. Try
+Shared islands at Grand size for land and naval battles. For a shorter
+game, try Ridges at Compact size. On Open ocean, each tribe gets an
+island. The seed changes the coves, ridges and approaches.
+The plus signs mark unused starting camps.
+
+Three picks for an evening with friends
+
+  2 vs 2   Standard   Narrow straits   639025   Totems off
+  3 vs 3   Vast       Two coasts       983793   Totems on
+  4 vs 4   Grand      Shared islands   814931   Totems on
+
+Set the map, size, camps and totems before you type the seed. Select
+Apply. For 2 vs 2 and 3 vs 3, put the camps on the left together and
+the camps on the right together. On Shared islands give one team the west
+and south islands and the other the east and north islands. Each island
+has two camps. Swap sides for a rematch. Keep Brutal opponents on
+separate teams unless you want a co-op challenge.
+
+For a shorter 3 vs 3, try 646982 with totems on. On random Two coasts
+seeds, the teams won more evenly with totems off. When totems are on,
+the west can walk to Death Angel and the east can walk to Volcano.
+
+Switch Totems off under the map to play without Death Angel and Volcano.
+On Shared islands, the two totem islands have deep channels around them.
+Boats and balloons can both land there. Land Bridge cannot cross the reef.
+
+Your Shaman converts a ring of eight wild followers. You can give orders
+during the opening. Find more wild followers on the coasts and ridges.
+The last surviving tribe or team wins. The map is visible to everyone.
+
+The six latest alerts appear beside the lower left of the playfield.
+Click one to visit the event. Right-click to dismiss. Scroll over the
+icons for earlier events. Esc returns to the latest. Casts appear for
+every tribe, apart from the common Blast and Convert spells.
+If you lose, select Spectate or press Enter to keep watching.
+
+With Totems on, click a question mark in your spell deck to visit that
+stone. Right-click the stone with followers selected. Allies can help.
+Three to six worshippers count. At normal speed, six need three minutes
+for Death Angel or two for Volcano. Three take twice as long. Rivals
+interrupt the ritual. Survivors return to pray after the fight.
+
+The allied tribe with the most worshippers earns a single cast. In a
+tie, the first occupied prayer spot among the leading tribes decides.
+The grey rune cannot recharge from mana. Each stone rises again eight
+minutes after a claim at Normal speed. Anyone can contest it again.
+Armageddon, Teleport and Bloodlust remain special-map spells.
+
+Watch the Angel of Death totem early. If another tribe gets it, keep
+Fire Warriors together to protect your Shaman. A dragon can seize up to
+eight people. The amber diamonds over its health show how many captures
+it has left. When the last one goes dark, the dragon climbs away.
+
+Allies are safe from direct attack orders. Be careful with the ground,
+fire and lightning. A bolt can still kill followers in the target cell.
+
+    T           Chat with everyone       Shift + T   Chat with allies
+    Tab         Change chat channel      Enter       Send a message
+    Alt + click Mark land for allies     F4          Visit last mark
+    F5          Match statistics         P           Host pause/resume
+
+PAUSE, SAVE AND REJOIN
+
+Relaxed runs at two thirds of Normal speed. Fast runs at double Normal.
+The match clock counts game time.
+
+Press P to pause or resume. In a LAN game only the host controls the
+clock. Opening the Esc menu leaves a LAN game running. Choosing Save
+match pauses everyone until you finish or cancel. If you pressed P
+first, the game stays paused. Keep the host running even after defeat.
+
+  Save        In All spells, a solo skirmish or as the LAN host, press
+              Esc and choose Save match. Pick one of six slots. Each slot
+              keeps a backup when you replace a good save.
+  Resume      Choose Load game > Skirmish, LAN & training on the main
+              menu. Select the save. Pick Resume match for solo play
+              or Host saved game for LAN.
+              The game opens paused. Press P when everyone is ready.
+  LAN saves   Use the same build. Only the host needs the save. Friends
+              join with their saved player names before the host starts.
+              Teams, tribes and camps stay fixed. Computers cover missing
+              players. Resume solo lets you continue a LAN save alone.
+  Rejoin      Keep the guest game open to retry for up to two minutes.
+              If you closed it, use Join a LAN game on the same PC with
+              the same player name, host address, port and room key.
+              A Medium computer covers a lost seat after five seconds
+              until that player catches up.
+  Host left   Closing the host ends the room. The host can open a new
+              room from the last manual save. Save before leaving.
+
+ORIGINAL MAPS
+
+Choose Original maps, pick a starting rule and select Play Inferno.
+Standard starts with six Braves and a Shaman. Bonus spells adds Ghost
+Army, Teleport, Bloodlust and Armageddon. Full spellbook gives you all
+20 spells ready to cast.
+
+Established village starts in a working settlement. The game plays
+the opening orders while the coast loads. No save slot is overwritten.
+
+The other three tribes are active. Press P to pause while you look around.
+You can move the camera while paused. Press P again to resume.
+
+    Z    Guard Tower and village square     X    Boat Hut and slipway
+    C    Balloon Hut and yard               V    Temple and braziers
+
+Shift plus one of those keys replaces that map point. Save and load keep
+your choices. Restart returns to the settled opening.
+
+Press Esc > Save match to name a save. From the main menu choose
+Load game > Original maps to continue. F9 saves to the quicksave slot
+and F8 loads it while playing Inferno.
+
+COMMANDS
+
+Left-click a follower or drag a box over a group. Shift adds or removes
+people. Right-click to move, gather wood, worship, enter, build or attack.
+A followed by right-click orders an attack move. S stops an order. H holds
+position. Ctrl with 1 to 6 stores a group of followers or buildings.
+Tap its number to recall. Double-tap to jump there instantly. A Shaman
+rejoins her group when she returns. For a group of two or more, look
+beside the pointer to see the selection count.
+
+In the Followers tab, click a role or job repeatedly to add one follower
+at a time. Shift-click selects all matches. Ctrl-click picks five. Use
+the globe beside the Shaman to switch counts and selection between the
+whole island and the visible area. Enter opens the map. Pan at any edge.
+Right-click a role or job to visit each match. Left-click the same icon
+to select the person you just visited, even in a crowd.
+
+Select a Brave to see building plans. The Brave portrait prefers someone
+free outdoors. Right-click the portrait of a resident, trainee, tower guard
+or passenger to send that person out. New Brave converts look for reachable
+work or a bed after a short idle spell. A direct order takes priority.
+The axe marks a tree you can chop. Logs mark timber ready to collect.
+Right-click to gather wood for a nearby plan. Builders look for
+a nearby unfinished plan when they finish work. Look for gold corners
+and a condition bar when you select a building. Right-click a damaged
+roof with a Brave to repair it. Watch for the wood delivery and hammer
+strokes once the fire is out. Idle Braves can rest in a nearby home
+after about ten seconds. Stop or Hold keeps them where you put them.
+If the main door is blocked, residents can use another safe exit on
+the same plot. A house with no exit stops growing. Restore a path
+beside it to let people leave and the household grow again.
+
+Select a school, then right-click your Shaman or her portrait. The flag
+follows her. Each graduate walks out and joins her escort, even if she
+moved during training. A graduate who finishes while she's returning
+waits for her. Houses and towers can also send followers to protect her.
+
+Right-click the ground or minimap to use a fixed destination instead.
+Right-click the same roof to clear the flag. Existing guards keep their
+orders. Workshops use fixed destinations. Guard posts use patrol orders.
+
+Select a boat and right-click water to sail. Right-click dry ground to
+land the crew and continue on foot. A balloon can hover over land.
+Press A and right-click land to land and attack-move from either craft.
+Shift-click other craft or drag across their centres to select a fleet.
+Disembark All takes each crew to the nearest safe spot. Right-click a
+craft in the fleet panel to unload just that crew, or click to inspect it.
+
+Right-click an empty craft with a follower to claim it. A loose hull can
+come back a short way to meet you. Its colours change on boarding.
+Boats steer around shallows and can choose a new berth if a spell moves
+the shore. Raising ground directly under a boat can still strand it.
+If the passage closes, order a fresh landing on a reachable beach.
+
+Right-click your Shaman or her portrait with followers selected to escort
+her. Guards engage nearby enemies and return to her after the fight.
+During melee, a move or attack-move waits until the fight ends. A new
+destination replaces it. Use Shift to queue the next leg. A Shaman can
+still cast within range during a fight.
+To drive raiders out, right-click your attacked roof with a Brave, Warrior
+or Shaman. The defenders use the door and fight the raiders outside.
+Attack an occupied tower with a melee follower to drive the guard out
+through the door. A Priest can stop an attacker by starting a sermon.
+A strong earthquake can break a building apart if its footing fails.
+
+Right-click a guard post to circle the fire. Shift-click the next post
+to patrol between them. You can also Shift-right-click the second fire.
+Fire Warriors shoot in range while patrolling or moving. They pause
+briefly to fire and resume the route. Braves wait beside the training
+building and enter one at a time as the previous graduate steps out.
+
+Fire Warriors shoot farther from towers and high ground, including at
+flying targets. Priests also gain reach from both. Listeners below a
+cliff can kneel where they stand. An intervening ridge can block them.
+Height also increases the range of the Shaman's local spells.
+
+A Priest preaches. Right-click an opposing follower to approach them,
+or choose a spot to preach. Listeners kneel as they convert. Up to four
+nearby Priests of your tribe can speed this up. Preaching reveals the
+speaker. Ordinary invisibility does not protect a listener. A Priest on
+escort finishes preaching before rejoining the Shaman. If you order the
+Priest away, former listeners can attack.
+
+Priests fight enemy Shamans and other Priests. Damage interrupts
+preaching and releases the audience. Hold keeps a guard from pursuing.
+
+With a Spy selected, right-click a follower other than a Shaman to copy
+the visible outfit and colours. The mask takes 12 turns.
+Click a tribe badge for a Brave disguise. Right-click a badge to unmask.
+Foreign colours fool automatic guards and Priests. An explicit attack,
+a targeted sermon or a witness to sabotage can expose the Spy. Look for
+the flame cursor and right-click an enemy building to set it alight.
+
+A defending computer gets one check per encounter with a disguised Spy.
+Easy checks 10% of the time, Medium 35%, Hard 70% and Brutal 100%.
+A nearby defender must be able to reach you. Patrols check at close
+range. The village has a wider watch. A lone Priest can preach at you.
+At Normal, more than eight seconds clear of that tribe's camp and guards
+can give them another check when you come back.
+
+Keep a house occupied and leave timber available. Its crew gathers wood,
+fits a new frame and thatches the roof as it grows to the next size.
+
+The plan symbol follows your mouse and turns red on a blocked plot.
+A Boat Hut needs a low beach inside your territory with clear water in
+front. Choose its plan and press Tab to find a valid site. The ramp turns
+toward the sea. Space rotates the plan. Left-click to place it, then send
+Braves to work.
+
+Select the Shaman to see the spell deck. Hover a rune for its range.
+Left-click a spell, then left-click its target. Right-click the ground
+to cancel. Right-click a spell to toggle charging. Ctrl and right-click
+focus mana on that spell.
+Aim with the centre of the spell icon. Ivory means the target is out of
+range. The Shaman can approach a reachable target. Red means
+the cast is blocked. In a tower she stays for a nearby cast and steps
+out to reach a distant one. A boat or balloon will carry her into range
+if it can. With auto-cast off, confirm once in range.
+Esc opens the menu after pending actions are cleared.
+Choose Settings > Pointer > Icon only to restore the default pointer.
+The four other styles keep an arrow beside the spell.
+
+Convert and Firestorm cover circles. Lightning strikes the ground you
+choose, so aim a little ahead of a moving Shaman. A direct hit kills her
+unless she has a shield. Strike a tower to kill its guards and start a fire.
+Target a dragon with Lightning, or select Fire Warriors and
+right-click its body or wings to focus fire. Four full hits from Lightning
+can kill a fresh dragon. Be ready for it to turn on the shooters.
+
+At rebirth, the Shaman clears hazards and enemies from her stone circle
+and restores the ground there. A fall in battle sends a burst of tribal
+colour between the crests. Only a rival's kill can earn a mana reward.
+
+While charging, a pale bar fills the space ahead of the blue bar. Each
+time it reaches the end, blue advances one step. Ten steps add a cast.
+Gold preserves the progress of a paused spell. The long mana bar shows
+ordinary production. A Shaman and 48 working Braves fill it. Income can
+keep growing beyond that mark. A pulse shows you have mana to spend.
+Idle followers earn less. Working Braves earn the most. Each student
+inside a training hut takes a share. Waiting Braves cost nothing.
+
+In skirmishes, killing an enemy Shaman adds at least 40,000 mana for
+spells, paid over 16 seconds at Normal speed. If no spells need mana,
+the reward waits. Hover the mana bar to check the remaining reserve.
+
+On both maps, a Shaman has a slightly larger circle. Warriors are diamonds,
+Fire Warriors are squares, Priests are crosses and Spies are rings.
+A flying Death Angel has wings. Small sand-coloured diamonds mark wild
+people. Scroll the minimap in small steps to zoom at the pointer.
+A click centres the chosen spot in the space to the right of the menu.
+
+Pan at the screen edges. Left and Right rotate, Up and Down tilt. Scroll
+to zoom. Enter opens and closes the globe. Q and E also turn the camera.
+In globe view, combine an arrow key and the matching edge for double speed.
+F1 opens controls at the main menu and the field guide during a full
+match. Use F10 for a clean view and F11 to switch window mode.

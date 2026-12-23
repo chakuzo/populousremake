@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Update="Fixtures/navigation-*.csv" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="Fixtures/reincarnation-ground-4752.csv" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="Fixtures/bridges-4752.csv" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="Fixtures/lightning-direct-4752.csv" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="Fixtures/flooded-foundations-4752.csv" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="Fixtures/shipyard-channel-4752.csv" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="Fixtures/flatten-buildings-4752.csv" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="Fixtures/flatten-4752.csv" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="Fixtures/ground-spells-4752.csv" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="Fixtures/settlement-assault-4752.csv" CopyToOutputDirectory="PreserveNewest" />
+    <Compile Include="../*.cs" />
+    <Compile Include="../../Multiplayer/*.cs" />
+    <Compile Include="../../GameInstallation.cs" />
+  </ItemGroup>
+</Project>
